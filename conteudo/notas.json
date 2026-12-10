@@ -1,8 +1,7 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "title": "O Abismo",
   "changes": [
-    "Agora há conta com nome e senha, e o ranking da semana está no ar com abates, ouro e tempo. Guarde a senha: não há como recuperá-la.",
-    "Todo mundo recomeça do zero: ouro, níveis, desbloqueios e opções voltam ao início, para a primeira semana valer igual para todos."
+    "O launcher agora se atualiza sozinho. Baixe-o mais esta vez; das próximas, ele cuida disso."
   ]
 }
