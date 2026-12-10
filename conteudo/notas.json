@@ -1,12 +1,8 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "title": "O Abismo",
   "changes": [
-    "A Patrulheira ganhou visual novo e chegaram o Mago Tiefling e o Necromante. Nas armas: Arco, Adaga, Garras a Vapor, Arco Mágico, Grimório de Fogo, Orbe de Gelo, Cajado Corrompido e Grimório da Morte.",
-    "Habilidades novas: Cárcere de Geada, Última Bandeira, Mercador de Plantão, Flecha Arcana, Bola de Fogo e Selo de Ruptura. Inventário, build e galeria mostram o que você leva, e o CTRL abre os números das cartas.",
-    "O Abismo agora desce por cavernas, ruínas soterradas e profundezas, com saída para os Campos de Trigo. Lá embaixo esperam A Fome do Abismo e, para quem insistir, a Gula.",
-    "A horda ganhou companhia: Meteorito Vivo, Zumbi, Armadura Viva, Avarento, Inquilino, Acorrentados, Piromante Funerário, Carcereiro Glacial e esqueletos de espada e escudo. Ninguém trouxe presente.",
-    "Dá para descer em dupla pelo Cooperativo, criando uma sala por IP. Sem companhia, o treino coloca um bot ao seu lado.",
-    "Introdução em silhuetas, trilha e sons novos acompanham a descida. O launcher oficial instala tudo, e jogo e launcher ganharam o capacete do cavaleiro como ícone."
+    "Agora há conta com nome e senha, e o ranking da semana está no ar com abates, ouro e tempo. Guarde a senha: não há como recuperá-la.",
+    "Todo mundo recomeça do zero: ouro, níveis, desbloqueios e opções voltam ao início, para a primeira semana valer igual para todos."
   ]
 }
