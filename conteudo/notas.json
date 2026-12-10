@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "title": "O Abismo",
   "changes": [
     "A Patrulheira ganhou visual novo e chegaram o Mago Tiefling e o Necromante. Nas armas: Arco, Adaga, Garras a Vapor, Arco Mágico, Grimório de Fogo, Orbe de Gelo, Cajado Corrompido e Grimório da Morte.",
@@ -7,6 +7,6 @@
     "O Abismo agora desce por cavernas, ruínas soterradas e profundezas, com saída para os Campos de Trigo. Lá embaixo esperam A Fome do Abismo e, para quem insistir, a Gula.",
     "A horda ganhou companhia: Meteorito Vivo, Zumbi, Armadura Viva, Avarento, Inquilino, Acorrentados, Piromante Funerário, Carcereiro Glacial e esqueletos de espada e escudo. Ninguém trouxe presente.",
     "Dá para descer em dupla pelo Cooperativo, criando uma sala por IP. Sem companhia, o treino coloca um bot ao seu lado.",
-    "Introdução em silhuetas, trilha e sons novos acompanham a descida. O launcher oficial instala tudo, e jogo e launcher ganharam o capacete do cavaleiro como ícone."
+    "Há introdução em silhuetas, trilha e sons novos. O launcher oficial instala tudo e mostra no Discord que você está jogando End-Less Dungeon. Jogo e launcher ganharam o capacete do cavaleiro como ícone."
   ]
 }
