@@ -1,7 +1,8 @@
 {
-  "version": "0.1.10",
+  "version": "0.1.11",
   "title": "O Abismo",
   "changes": [
+    "O ouro do Cooperativo agora chega à loja.",
     "Personagens e armas agora se compram com ouro.",
     "Alabarda e Espada e Escudo são de graça desde o início.",
     "Sete melhorias novas na loja.",
@@ -12,6 +13,7 @@
     "O launcher mostra no Discord que você está jogando."
   ],
   "icones": [
+    "moeda",
     "cadeado",
     "espada_escudo",
     "brasa",
@@ -22,6 +24,10 @@
     "estrela"
   ],
   "detalhes": [
+    [
+      "+ Cada partida em dupla soma no seu ouro, uma vez só.",
+      "Treino com bot continua sem render ouro."
+    ],
     [
       "Patrulheira custa 2500 e Mago Tiefling, 3000.",
       "Armas: de 900 a 1800 de ouro.",
