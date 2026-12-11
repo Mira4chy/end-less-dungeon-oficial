@@ -1,28 +1,62 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "title": "O Abismo",
   "changes": [
     "Personagens e armas agora se compram com ouro.",
     "Alabarda e Espada e Escudo são de graça desde o início.",
-    "Patrulheira custa 2500 e Mago Tiefling, 3000.",
-    "Sete melhorias novas na loja. As antigas ficaram mais fracas.",
-    "Necromante, Cajado Corrompido e Arco Mágico estão trancados.",
+    "Sete melhorias novas na loja.",
+    "As melhorias antigas ficaram mais fracas.",
     "Compras, ouro e tempo recomeçaram do zero.",
-    "Abismo com novas zonas, Campos de Trigo e dois chefes.",
-    "Novos inimigos na horda, do Zumbi ao Carcereiro Glacial.",
-    "Cooperativo em dupla, por IP ou com um bot.",
+    "O Abismo cresceu.",
+    "Dá para jogar em dupla pelo Cooperativo.",
     "O launcher mostra no Discord que você está jogando."
   ],
   "icones": [
     "cadeado",
     "espada_escudo",
-    "bolsa",
     "brasa",
-    "coroa",
+    "bolsa",
     "ampulheta",
     "habilidade_abismo",
-    "caveira",
     "bota",
     "estrela"
+  ],
+  "detalhes": [
+    [
+      "Patrulheira custa 2500 e Mago Tiefling, 3000.",
+      "Armas: de 900 a 1800 de ouro.",
+      "Trancados: Necromante, Cajado Corrompido e Arco Mágico."
+    ],
+    [],
+    [
+      "+ Pele de Cripta: menos 2% de dano recebido por nível.",
+      "+ Brasa Teimosa: recupera 0,2 de vida por segundo.",
+      "+ Fôlego do Fugitivo: esquiva 4% mais rápida.",
+      "+ Anotações de Cova: mais 4% de experiência.",
+      "+ Golpe de Misericórdia: mais 6% de dano em feridos.",
+      "+ Passo de Sombra: mais tempo intocável após o dano.",
+      "+ Lábia de Taverna: mercador 4% mais barato."
+    ],
+    [
+      "- Forja de Sangue: dano, de 6% para 4% por nível.",
+      "- Sangue Antigo: vida, de 12 para 8.",
+      "- Ritmo de Guerra: ataque, de 3% para 2%.",
+      "- Botas do Abismo: velocidade, de 4% para 3%.",
+      "- Olho do Carrasco: crítico, de 2% para 1,5%.",
+      "- Bolsa do Saqueador: ouro, de 10% para 6%.",
+      "- Ímã de Almas: alcance, de 15% para 10%.",
+      "- Lâmina Gêmea: preço, de 600 para 900.",
+      "- Supremos: recarga reduz 4% por nível, antes 6%."
+    ],
+    [],
+    [
+      "+ Zonas novas e os Campos de Trigo.",
+      "+ Chefes: A Fome do Abismo e a Gula.",
+      "+ Inimigos, do Zumbi ao Carcereiro Glacial."
+    ],
+    [
+      "+ Sala por IP ou treino com um bot."
+    ],
+    []
   ]
 }
