@@ -1,12 +1,28 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "title": "O Abismo",
   "changes": [
-    "O progresso recomeçou: compras, ouro e tempo voltam a zero para todos. Patrulheira, Mago Tiefling e armas agora se compram com ouro. Necromante, Cajado Corrompido e Arco Mágico ficam trancados por enquanto.",
-    "A loja ganhou as abas Personagens e Armas e sete melhorias novas, de Pele de Cripta a Lábia de Taverna. As melhorias antigas ficaram mais fracas. O Abismo cobra caro de quem se acostuma.",
-    "A Patrulheira ganhou visual novo, e chegaram o Mago Tiefling, armas e habilidades novas. Inventário, build e galeria mostram o que você leva, e o CTRL abre os números das cartas.",
-    "O Abismo agora desce por cavernas, ruínas soterradas e profundezas, com saída para os Campos de Trigo. Lá embaixo esperam A Fome do Abismo e, para quem insistir, a Gula.",
-    "A horda ganhou companhia: Meteorito Vivo, Zumbi, Armadura Viva, Avarento, Inquilino, Acorrentados, Piromante Funerário, Carcereiro Glacial e esqueletos de espada e escudo. Ninguém trouxe presente.",
-    "Dá para descer em dupla pelo Cooperativo, por IP ou com um bot. Há introdução, trilha e sons novos, ícone de capacete, e o launcher mostra no Discord que você está jogando End-Less Dungeon."
+    "Personagens e armas agora se compram com ouro.",
+    "Alabarda e Espada e Escudo são de graça desde o início.",
+    "Patrulheira custa 2500 e Mago Tiefling, 3000.",
+    "Sete melhorias novas na loja. As antigas ficaram mais fracas.",
+    "Necromante, Cajado Corrompido e Arco Mágico estão trancados.",
+    "Compras, ouro e tempo recomeçaram do zero.",
+    "Abismo com novas zonas, Campos de Trigo e dois chefes.",
+    "Novos inimigos na horda, do Zumbi ao Carcereiro Glacial.",
+    "Cooperativo em dupla, por IP ou com um bot.",
+    "O launcher mostra no Discord que você está jogando."
+  ],
+  "icones": [
+    "cadeado",
+    "espada_escudo",
+    "bolsa",
+    "brasa",
+    "coroa",
+    "ampulheta",
+    "habilidade_abismo",
+    "caveira",
+    "bota",
+    "estrela"
   ]
 }
